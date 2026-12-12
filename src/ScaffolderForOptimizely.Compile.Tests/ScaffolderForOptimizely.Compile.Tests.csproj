@@ -40,7 +40,7 @@
          Resolved 7.0.3, which has no 7.x fix. Kept on the same version as ScaffolderForOptimizely.Core's
          reference, which flows in through the project reference: anything lower fails restore with
          NU1605. 11.0 and later don't support net8.0. -->
-    <PackageReference Include="System.Text.Json" Version="10.0.15" />
+    <PackageReference Include="System.Text.Json" Version="10.0.16" />
   </ItemGroup>
 
   <ItemGroup>
