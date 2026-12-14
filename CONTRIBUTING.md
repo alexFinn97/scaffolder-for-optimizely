@@ -59,6 +59,8 @@ Only use `<NuGetAuditSuppress Include="<advisory URL>" />` if there's no fix. Us
 
 All the NuGet projects share one entry on purpose. Dependabot follows project references, so the test projects' reference to `ScaffolderForOptimizely.Core` means it updates Core from there too. With separate entries, the same package was updated in different pull requests to different versions, and restore failed with NU1605 (package downgrade). One entry updates every copy of a package together.
 
+Security fixes have their own group, `nuget-security`, for the same reason. A group only covers version updates unless it says otherwise, so security fixes used to arrive as one pull request per project. Each one left the other projects on the vulnerable version, so restore failed with NU1903 (known vulnerability) or NU1605, and none of the pull requests could pass on its own.
+
 The ignore list is deliberate:
 
 - **Visual Studio set:** `Microsoft.CodeAnalysis.CSharp`, `Microsoft.VisualStudio.LanguageServices`, `Newtonsoft.Json` and `Community.VisualStudio.Toolkit.17` match what the oldest supported Visual Studio loads, so they're never bumped, including the test projects' own copies. Update those by hand.

@@ -59,6 +59,14 @@ updates:
           - version-update:semver-major
     groups:
       nuget:
+        applies-to: version-updates
+        patterns:
+          - "*"
+      # A group only covers version updates unless it says otherwise, so security fixes were
+      # opened one pull request per project. Each one left the other projects on the vulnerable
+      # version, and restore failed with NU1903 or NU1605. This keeps them in one pull request.
+      nuget-security:
+        applies-to: security-updates
         patterns:
           - "*"
 
