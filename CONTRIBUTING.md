@@ -38,6 +38,7 @@ Please add or update scenarios with any template change. The compile tests are w
 - Branch from `develop`, and keep each pull request to one change.
 - Match the existing style: `.editorconfig` is the reference, with file-scoped namespaces and nullable enabled.
 - Add a line to the `Unreleased` section of `CHANGELOG.md` for anything users would notice.
+- CI runs on every pull request and on pushes to `master`, but not after merges into `develop`. To check `develop` (or any branch), run it from **Actions → CI → Run workflow**, or with `gh workflow run ci.yml --ref develop`.
 - CI's **dependency-review** check fails a pull request that adds or bumps a package with a known moderate, high or critical vulnerability.
 
 ## Vulnerable packages
