@@ -4,6 +4,8 @@ on:
   push:
     branches: [master]
   pull_request:
+  # Run it by hand on any branch, for example develop after merges, which don't trigger it.
+  workflow_dispatch:
 
 permissions:
   contents: read
