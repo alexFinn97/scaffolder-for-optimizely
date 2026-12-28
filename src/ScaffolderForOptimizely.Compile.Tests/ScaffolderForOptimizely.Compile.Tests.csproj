@@ -20,7 +20,7 @@
     <PackageReference Include="EPiServer.CMS.AspNetCore.Mvc" Version="12.25.0" />
     <PackageReference Include="EPiServer.CMS.Core" Version="12.25.0" />
     <!-- EPiServer.Shell: editor descriptors, selection factories, visitor group criteria. -->
-    <PackageReference Include="EPiServer.CMS.UI.Core" Version="12.35.1" />
+    <PackageReference Include="EPiServer.CMS.UI.Core" Version="12.35.2" />
     <!-- Commerce 14: catalog content, promotions, payment, shipping and order services. -->
     <PackageReference Include="EPiServer.Commerce.Core" Version="14.50.0" />
     <PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="4.8.0" />
