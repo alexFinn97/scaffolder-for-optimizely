@@ -8,7 +8,7 @@
 
   <ItemGroup>
     <!-- Scriban ships inside the VSIX. -->
-    <PackageReference Include="Scriban" Version="7.6.1" />
+    <PackageReference Include="Scriban" Version="7.7.0" />
     <!-- Newtonsoft.Json and Roslyn are already loaded inside Visual Studio, so they must not be
          copied into the VSIX. Roslyn is compile-only here; consumers (tests) reference it themselves. -->
     <PackageReference Include="Newtonsoft.Json" Version="13.0.3" PrivateAssets="all" />
